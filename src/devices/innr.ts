@@ -956,6 +956,22 @@ export const definitions: DefinitionWithExtend[] = [
         extend: [m.light({colorTemp: {range: [50, 1000]}, color: {modes: ["xy", "hs"], enhancedHue: true}})],
     },
     {
+        zigbeeModel: ["OFL 250 C"],
+        model: "OFL 250 C",
+        vendor: "Innr",
+        description: "Outdoor flex light colour LED strip, 5m, 3000lm, RGBW",
+        ota: true,
+        extend: [m.light({colorTemp: {range: [1000, 20000]}, color: {modes: ["xy", "hs"], applyRedFix: true}, enhancedHue: true, turnsOffAtBrightest1: true})],
+    },
+    {
+        zigbeeModel: ["OFL 290 C"],
+        model: "OFL 290 C",
+        vendor: "Innr",
+        description: "Outdoor flex light colour LED strip, 10m, 3400lm, RGBW",
+        ota: true,
+        extend: [m.light({colorTemp: {range: [1000, 20000]}, color: {modes: ["xy", "hs"], applyRedFix: true}, enhancedHue: true, turnsOffAtBrightest1: true})],
+    },
+    {
         zigbeeModel: ["OFL 120 C"],
         model: "OFL 120 C",
         vendor: "Innr",
